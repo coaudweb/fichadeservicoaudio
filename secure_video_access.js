@@ -1,6 +1,7 @@
 /**
  * Script de Controle de Acesso Seguro - Ficha de Serviço Video
  * Bloqueia acesso mobile e protege URL do AppSheet Video
+ * parametros UTF-8 , Windows 
  */
 
 class SecureVideoAppSheetAccess {
